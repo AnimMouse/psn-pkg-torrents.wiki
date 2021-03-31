@@ -1,3 +1,5 @@
+Update: Deprecated, now uses automatic piece size calculation.
+
 2^19 = 524 288 = 512 KiB for filesizes between 512 MiB - 1024 MiB
 
 2^20 = 1 048 576 = 1024 KiB for filesizes between 1 GiB - 2 GiB
