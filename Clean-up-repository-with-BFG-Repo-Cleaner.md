@@ -2,7 +2,7 @@ Download [BFG Repo-Cleaner](https://rtyley.github.io/bfg-repo-cleaner/)
 
 `git clone --mirror https://github.com/AnimMouse/psn-pkg-torrents.git`
 
-`java -jar bfg.jar --delete-files *.torrent psn-pkg-torrents`
+`java -jar bfg.jar --delete-files *.torrent psn-pkg-torrents.git`
 
 `cd psn-pkg-torrents.git`
 
