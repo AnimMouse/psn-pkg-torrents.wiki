@@ -1,3 +1,5 @@
+If the deleted torrents in this repository takes up space, it's time to clean it.
+
 Download [BFG Repo-Cleaner](https://rtyley.github.io/bfg-repo-cleaner/)
 
 `git clone --mirror https://github.com/AnimMouse/psn-pkg-torrents.git`
