@@ -1,0 +1,1 @@
+Please refer to [DMCA.md](https://github.com/AnimMouse/psn-pkg-torrents/blob/main/DMCA.md) if you think this is piracy.
