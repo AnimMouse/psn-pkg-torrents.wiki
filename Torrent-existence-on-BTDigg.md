@@ -4,7 +4,7 @@ In order for the magnet link to work, the torrent should achieve [Magnet link st
 
 ###### New Torrents
 
-* [Pro Evolution Soccer 2018](https://btdig.com/ff8b065b0a9cb1ccf10c0cbe288acb835ae28abd)
+* [Pro Evolution Soccer 2018 PS3](https://btdig.com/ff8b065b0a9cb1ccf10c0cbe288acb835ae28abd)
 * [Resident Evil 5 - Gold Edition PS3](https://btdig.com/53d15cb72c3d6980e1639ed8ed586aa3823eee46)
 
 ###### Old Torrents
