@@ -13,3 +13,5 @@ This allows downloading PSN PKG files that can be paused.
 [PS4 Games](https://github.com/AnimMouse/psn-pkg-torrents/tree/main/PS4)
 
 [Search Games](https://github.com/AnimMouse/psn-pkg-torrents/find/main)
+
+[Download All Torrents](https://github.com/AnimMouse/psn-pkg-torrents/archive/refs/heads/main.zip)
