@@ -1,4 +1,6 @@
-Welcome to the psn-pkg-torrents wiki!
+![PSN PKG Torrents Logo](https://repository-images.githubusercontent.com/185621388/7599c855-ba6f-4cf4-9486-af1179353ced)
+
+# Welcome to the psn-pkg-torrents wiki!
 
 I made this because I have a slow internet before.
 
